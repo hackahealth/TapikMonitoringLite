@@ -1,0 +1,16 @@
+{
+  "name": "tapik-lite",
+  "version": "1.0.0",
+  "description": "TAPIK Lite: local-only inverter monitoring over Modbus TCP / RTU-over-TCP",
+  "main": "src/index.js",
+  "private": false,
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

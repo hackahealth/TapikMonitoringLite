@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAPIK Lite — پایش اینورتر</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="auth" class="auth hidden">
+  <form id="authForm" class="card">
+    <h1>TAPIK Lite</h1>
+    <p id="authHint" class="muted"></p>
+    <label>رمز <input type="password" id="authPw" autocomplete="current-password" required minlength="8"></label>
+    <button type="submit" id="authBtn">ورود</button>
+    <p id="authErr" class="err"></p>
+  </form>
+</section>
+
+<main id="main" class="hidden">
+  <header class="top">
+    <h1>TAPIK Lite <span class="muted small" id="ver" dir="ltr"></span></h1>
+    <nav>
+      <button data-tab="dash" class="tab active">پایش</button>
+      <button data-tab="devices" class="tab">اینورترها</button>
+      <button data-tab="settings" class="tab">تنظیمات</button>
+      <button id="logout" class="ghost">خروج</button>
+    </nav>
+  </header>
+
+  <section id="tab-dash">
+    <div class="kpis">
+      <div class="card kpi"><div class="muted">توان کل</div><div class="big" id="kTotal">—</div></div>
+      <div class="card kpi"><div class="muted">تولید امروز</div><div class="big" id="kToday">—</div></div>
+      <div class="card kpi"><div class="muted">آنلاین</div><div class="big" id="kOnline">—</div></div>
+    </div>
+    <div class="card">
+      <h2>وضعیت لحظه‌ای</h2>
+      <div class="scroll"><table id="liveTable"><thead><tr>
+        <th>اینورتر</th><th>وضعیت</th><th>توان (kW)</th><th>DC (kW)</th><th>امروز (kWh)</th><th>کل (kWh)</th><th>فرکانس</th><th>دما</th><th>آخرین خوانش</th>
+      </tr></thead><tbody></tbody></table></div>
+    </div>
+    <div class="card">
+      <h2>نمودار</h2>
+      <div class="row">
+        <select id="hDev"></select>
+        <select id="hKey"></select>
+        <select id="hRange">
+          <option value="1">۲۴ ساعت</option><option value="7">۷ روز</option><option value="30">۳۰ روز</option><option value="365">یک سال</option>
+        </select>
+        <button id="hCsv" class="ghost">خروجی CSV</button>
+      </div>
+      <div class="chartBox"><canvas id="chart"></canvas></div>
+      <p id="hEmpty" class="muted hidden">برای این بازه داده‌ای ثبت نشده است.</p>
+    </div>
+  </section>
+
+  <section id="tab-devices" class="hidden">
+    <div class="card">
+      <h2 id="fTitle">افزودن اینورتر</h2>
+      <form id="devForm" class="grid">
+        <input type="hidden" id="fId">
+        <label>نام <input id="fName" required maxlength="80"></label>
+        <label>مدل <select id="fMap" required></select></label>
+        <label>نشانی IP <input id="fHost" required placeholder="192.168.1.50"></label>
+        <label>پورت <input id="fPort" type="number" value="502" min="1" max="65535"></label>
+        <label>Unit ID <input id="fUnit" type="number" value="1" min="0" max="247"></label>
+        <label>اتصال
+          <select id="fFraming"><option value="tcp">Modbus TCP</option><option value="rtu">RTU روی TCP (مبدل RS485)</option></select>
+        </label>
+        <label>توان نامی (kW) <input id="fRated" type="number" step="any" min="0"></label>
+        <label class="chk"><input id="fEnabled" type="checkbox" checked> فعال</label>
+        <div class="actions">
+          <button type="submit">ذخیره</button>
+          <button type="button" id="fCancel" class="ghost hidden">انصراف</button>
+        </div>
+        <p id="fNote" class="muted small full"></p>
+        <p id="fErr" class="err full"></p>
+      </form>
+    </div>
+    <div class="card">
+      <h2>فهرست</h2>
+      <div class="scroll"><table id="devTable"><thead><tr><th>نام</th><th>مدل</th><th>نشانی</th><th>Unit</th><th>وضعیت</th><th></th></tr></thead><tbody></tbody></table></div>
+    </div>
+  </section>
+
+  <section id="tab-settings" class="hidden">
+    <form id="pwForm" class="card narrow">
+      <h2>تغییر رمز</h2>
+      <label>رمز فعلی <input type="password" id="pwCur" required autocomplete="current-password"></label>
+      <label>رمز تازه <input type="password" id="pwNew" required minlength="8" autocomplete="new-password"></label>
+      <button type="submit">ذخیره</button>
+      <p id="pwMsg" class="muted"></p>
+    </form>
+  </section>
+</main>
+<script src="vendor/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

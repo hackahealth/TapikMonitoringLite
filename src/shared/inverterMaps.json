@@ -1,0 +1,3269 @@
+[
+ {
+  "id": "huawei_sun2000_ktl_m0_m1",
+  "name": "Huawei SUN2000 (سری KTL / M0 / M1)",
+  "protocol": "modbus_tcp",
+  "byte_order": "big_endian",
+  "notes": "پورت 502، Unit ID پیش‌فرض 1 (روی SmartLogger معمولاً 0 یا شماره اینورتر). آدرس‌ها مطابق سند Modbus Interface Definitions هوآوی است.",
+  "registers": [
+   {
+    "key": "pv1_voltage",
+    "name": "PV1 Voltage",
+    "address": 32016,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv1_current",
+    "name": "PV1 Current",
+    "address": 32017,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv2_voltage",
+    "name": "PV2 Voltage",
+    "address": 32018,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv2_current",
+    "name": "PV2 Current",
+    "address": 32019,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv3_voltage",
+    "name": "PV3 Voltage",
+    "address": 32020,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv3_current",
+    "name": "PV3 Current",
+    "address": 32021,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv4_voltage",
+    "name": "PV4 Voltage",
+    "address": 32022,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv4_current",
+    "name": "PV4 Current",
+    "address": 32023,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv5_voltage",
+    "name": "PV5 Voltage",
+    "address": 32024,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv5_current",
+    "name": "PV5 Current",
+    "address": 32025,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv6_voltage",
+    "name": "PV6 Voltage",
+    "address": 32026,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv6_current",
+    "name": "PV6 Current",
+    "address": 32027,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv7_voltage",
+    "name": "PV7 Voltage",
+    "address": 32028,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv7_current",
+    "name": "PV7 Current",
+    "address": 32029,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv8_voltage",
+    "name": "PV8 Voltage",
+    "address": 32030,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv8_current",
+    "name": "PV8 Current",
+    "address": 32031,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv9_voltage",
+    "name": "PV9 Voltage",
+    "address": 32032,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv9_current",
+    "name": "PV9 Current",
+    "address": 32033,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv10_voltage",
+    "name": "PV10 Voltage",
+    "address": 32034,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv10_current",
+    "name": "PV10 Current",
+    "address": 32035,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv11_voltage",
+    "name": "PV11 Voltage",
+    "address": 32036,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv11_current",
+    "name": "PV11 Current",
+    "address": 32037,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv12_voltage",
+    "name": "PV12 Voltage",
+    "address": 32038,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv12_current",
+    "name": "PV12 Current",
+    "address": 32039,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv13_voltage",
+    "name": "PV13 Voltage",
+    "address": 32040,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv13_current",
+    "name": "PV13 Current",
+    "address": 32041,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv14_voltage",
+    "name": "PV14 Voltage",
+    "address": 32042,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv14_current",
+    "name": "PV14 Current",
+    "address": 32043,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv15_voltage",
+    "name": "PV15 Voltage",
+    "address": 32044,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv15_current",
+    "name": "PV15 Current",
+    "address": 32045,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv16_voltage",
+    "name": "PV16 Voltage",
+    "address": 32046,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv16_current",
+    "name": "PV16 Current",
+    "address": 32047,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv17_voltage",
+    "name": "PV17 Voltage",
+    "address": 32048,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv17_current",
+    "name": "PV17 Current",
+    "address": 32049,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv18_voltage",
+    "name": "PV18 Voltage",
+    "address": 32050,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv18_current",
+    "name": "PV18 Current",
+    "address": 32051,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv19_voltage",
+    "name": "PV19 Voltage",
+    "address": 32052,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv19_current",
+    "name": "PV19 Current",
+    "address": 32053,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv20_voltage",
+    "name": "PV20 Voltage",
+    "address": 32054,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv20_current",
+    "name": "PV20 Current",
+    "address": 32055,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv21_voltage",
+    "name": "PV21 Voltage",
+    "address": 32056,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv21_current",
+    "name": "PV21 Current",
+    "address": 32057,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv22_voltage",
+    "name": "PV22 Voltage",
+    "address": 32058,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv22_current",
+    "name": "PV22 Current",
+    "address": 32059,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv23_voltage",
+    "name": "PV23 Voltage",
+    "address": 32060,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv23_current",
+    "name": "PV23 Current",
+    "address": 32061,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "pv24_voltage",
+    "name": "PV24 Voltage",
+    "address": 32062,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv24_current",
+    "name": "PV24 Current",
+    "address": 32063,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "input_power_kw",
+    "name": "DC Input Power",
+    "address": 32064,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "voltage_l1",
+    "name": "Phase A Voltage",
+    "address": 32069,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "voltage_l2",
+    "name": "Phase B Voltage",
+    "address": 32070,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "voltage_l3",
+    "name": "Phase C Voltage",
+    "address": 32071,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "current_l1",
+    "name": "Phase A Current",
+    "address": 32072,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "A"
+   },
+   {
+    "key": "current_l2",
+    "name": "Phase B Current",
+    "address": 32074,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "A"
+   },
+   {
+    "key": "current_l3",
+    "name": "Phase C Current",
+    "address": 32076,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "A"
+   },
+   {
+    "key": "peak_power_today_kw",
+    "name": "Peak Active Power Today",
+    "address": 32078,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "active_power_kw",
+    "name": "Active Power",
+    "address": 32080,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "reactive_power_kvar",
+    "name": "Reactive Power",
+    "address": 32082,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kVAr"
+   },
+   {
+    "key": "power_factor",
+    "name": "Power Factor",
+    "address": 32084,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": ""
+   },
+   {
+    "key": "frequency",
+    "name": "Grid Frequency",
+    "address": 32085,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "Hz"
+   },
+   {
+    "key": "efficiency",
+    "name": "Efficiency",
+    "address": 32086,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "%"
+   },
+   {
+    "key": "temperature_c",
+    "name": "Internal Temperature",
+    "address": 32087,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "°C"
+   },
+   {
+    "key": "insulation_mohm",
+    "name": "Insulation Resistance",
+    "address": 32088,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": "MΩ"
+   },
+   {
+    "key": "status_code",
+    "name": "Device Status",
+    "address": 32089,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   },
+   {
+    "key": "fault_code",
+    "name": "Fault Code",
+    "address": 32090,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   },
+   {
+    "key": "total_energy_kwh",
+    "name": "Accumulated Energy Yield",
+    "address": 32106,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.01,
+    "unit": "kWh"
+   },
+   {
+    "key": "daily_energy_kwh",
+    "name": "Daily Energy Yield",
+    "address": 32114,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.01,
+    "unit": "kWh"
+   }
+  ]
+ },
+ {
+  "id": "sungrow_sg",
+  "name": "Sungrow SG (سری رشته‌ای)",
+  "protocol": "modbus_tcp",
+  "byte_order": "big_endian",
+  "notes": "FC04 (Input Registers). آدرس‌های زیر آدرس واقعی روی سیم هستند؛ یعنی شماره داخل دفترچه Sungrow منهای یک (مثلاً 5031 دفترچه = 5030 اینجا). Unit ID پیش‌فرض 1، پورت 502.",
+  "registers": [
+   {
+    "key": "daily_energy_kwh",
+    "name": "Daily Power Yield",
+    "address": 5002,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "kWh"
+   },
+   {
+    "key": "total_energy_kwh",
+    "name": "Total Power Yield",
+    "address": 5003,
+    "function_code": 4,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 1,
+    "unit": "kWh"
+   },
+   {
+    "key": "temperature_c",
+    "name": "Internal Temperature",
+    "address": 5007,
+    "function_code": 4,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "°C"
+   },
+   {
+    "key": "pv1_voltage",
+    "name": "MPPT1 Voltage",
+    "address": 5010,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv1_current",
+    "name": "MPPT1 Current",
+    "address": 5011,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "pv2_voltage",
+    "name": "MPPT2 Voltage",
+    "address": 5012,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv2_current",
+    "name": "MPPT2 Current",
+    "address": 5013,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "pv3_voltage",
+    "name": "MPPT3 Voltage",
+    "address": 5014,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv3_current",
+    "name": "MPPT3 Current",
+    "address": 5015,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "input_power_kw",
+    "name": "Total DC Power",
+    "address": 5016,
+    "function_code": 4,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "voltage_l1",
+    "name": "Phase A Voltage",
+    "address": 5018,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "voltage_l2",
+    "name": "Phase B Voltage",
+    "address": 5019,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "voltage_l3",
+    "name": "Phase C Voltage",
+    "address": 5020,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "current_l1",
+    "name": "Phase A Current",
+    "address": 5021,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "current_l2",
+    "name": "Phase B Current",
+    "address": 5022,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "current_l3",
+    "name": "Phase C Current",
+    "address": 5023,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "active_power_kw",
+    "name": "Total Active Power",
+    "address": 5030,
+    "function_code": 4,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "reactive_power_kvar",
+    "name": "Total Reactive Power",
+    "address": 5032,
+    "function_code": 4,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kVAr"
+   },
+   {
+    "key": "power_factor",
+    "name": "Power Factor",
+    "address": 5034,
+    "function_code": 4,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": ""
+   },
+   {
+    "key": "frequency",
+    "name": "Grid Frequency",
+    "address": 5035,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "Hz"
+   },
+   {
+    "key": "status_code",
+    "name": "Work State",
+    "address": 5037,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   },
+   {
+    "key": "fault_code",
+    "name": "Fault Code",
+    "address": 5044,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   },
+   {
+    "key": "string1_current",
+    "name": "String 1 Current",
+    "address": 7012,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string2_current",
+    "name": "String 2 Current",
+    "address": 7013,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string3_current",
+    "name": "String 3 Current",
+    "address": 7014,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string4_current",
+    "name": "String 4 Current",
+    "address": 7015,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string5_current",
+    "name": "String 5 Current",
+    "address": 7016,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string6_current",
+    "name": "String 6 Current",
+    "address": 7017,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string7_current",
+    "name": "String 7 Current",
+    "address": 7018,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string8_current",
+    "name": "String 8 Current",
+    "address": 7019,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string9_current",
+    "name": "String 9 Current",
+    "address": 7020,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string10_current",
+    "name": "String 10 Current",
+    "address": 7021,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string11_current",
+    "name": "String 11 Current",
+    "address": 7022,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string12_current",
+    "name": "String 12 Current",
+    "address": 7023,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string13_current",
+    "name": "String 13 Current",
+    "address": 7024,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string14_current",
+    "name": "String 14 Current",
+    "address": 7025,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string15_current",
+    "name": "String 15 Current",
+    "address": 7026,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string16_current",
+    "name": "String 16 Current",
+    "address": 7027,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string17_current",
+    "name": "String 17 Current",
+    "address": 7028,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string18_current",
+    "name": "String 18 Current",
+    "address": 7029,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string19_current",
+    "name": "String 19 Current",
+    "address": 7030,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string20_current",
+    "name": "String 20 Current",
+    "address": 7031,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string21_current",
+    "name": "String 21 Current",
+    "address": 7032,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string22_current",
+    "name": "String 22 Current",
+    "address": 7033,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string23_current",
+    "name": "String 23 Current",
+    "address": 7034,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "string24_current",
+    "name": "String 24 Current",
+    "address": 7035,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   }
+  ]
+ },
+ {
+  "id": "growatt_max_mid_tl3_x",
+  "name": "Growatt (سری MAX / MID / TL3-X)",
+  "protocol": "modbus_tcp",
+  "byte_order": "big_endian",
+  "notes": "FC04 (Input Registers)، مطابق Growatt Modbus RTU Protocol. برخی مدل‌های قدیمی همین مقادیر را با FC03 هم می‌دهند.",
+  "registers": [
+   {
+    "key": "status_code",
+    "name": "Inverter Run State",
+    "address": 0,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   },
+   {
+    "key": "input_power_kw",
+    "name": "PV Input Power",
+    "address": 1,
+    "function_code": 4,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.0001,
+    "unit": "kW"
+   },
+   {
+    "key": "pv1_voltage",
+    "name": "PV1 Voltage",
+    "address": 3,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv1_current",
+    "name": "PV1 Current",
+    "address": 4,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "pv2_voltage",
+    "name": "PV2 Voltage",
+    "address": 7,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv2_current",
+    "name": "PV2 Current",
+    "address": 8,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "pv3_voltage",
+    "name": "PV3 Voltage",
+    "address": 11,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv3_current",
+    "name": "PV3 Current",
+    "address": 12,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "pv4_voltage",
+    "name": "PV4 Voltage",
+    "address": 15,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv4_current",
+    "name": "PV4 Current",
+    "address": 16,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "pv5_voltage",
+    "name": "PV5 Voltage",
+    "address": 19,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv5_current",
+    "name": "PV5 Current",
+    "address": 20,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "pv6_voltage",
+    "name": "PV6 Voltage",
+    "address": 23,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv6_current",
+    "name": "PV6 Current",
+    "address": 24,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "pv7_voltage",
+    "name": "PV7 Voltage",
+    "address": 27,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv7_current",
+    "name": "PV7 Current",
+    "address": 28,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "pv8_voltage",
+    "name": "PV8 Voltage",
+    "address": 31,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv8_current",
+    "name": "PV8 Current",
+    "address": 32,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "active_power_kw",
+    "name": "Output Active Power",
+    "address": 35,
+    "function_code": 4,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.0001,
+    "unit": "kW"
+   },
+   {
+    "key": "frequency",
+    "name": "Grid Frequency",
+    "address": 37,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "Hz"
+   },
+   {
+    "key": "voltage_l1",
+    "name": "Phase 1 Voltage",
+    "address": 38,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "current_l1",
+    "name": "Phase 1 Current",
+    "address": 39,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "voltage_l2",
+    "name": "Phase 2 Voltage",
+    "address": 42,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "current_l2",
+    "name": "Phase 2 Current",
+    "address": 43,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "voltage_l3",
+    "name": "Phase 3 Voltage",
+    "address": 46,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "current_l3",
+    "name": "Phase 3 Current",
+    "address": 47,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "daily_energy_kwh",
+    "name": "Energy Today",
+    "address": 53,
+    "function_code": 4,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.1,
+    "unit": "kWh"
+   },
+   {
+    "key": "total_energy_kwh",
+    "name": "Energy Total",
+    "address": 55,
+    "function_code": 4,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.1,
+    "unit": "kWh"
+   },
+   {
+    "key": "temperature_c",
+    "name": "Inverter Temperature",
+    "address": 93,
+    "function_code": 4,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "°C"
+   },
+   {
+    "key": "fault_code",
+    "name": "Fault Code",
+    "address": 105,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "sma_sunny_tripower_sunny_boy",
+  "name": "SMA Sunny Tripower / Sunny Boy",
+  "protocol": "modbus_tcp",
+  "byte_order": "big_endian",
+  "notes": "پروفایل Modbus خود SMA. معمولاً Unit ID = 3 و پورت 502. مقدار 0x80000000 در رجیسترهای int32 یعنی «داده نامعتبر».",
+  "registers": [
+   {
+    "key": "total_energy_kwh",
+    "name": "Total Yield",
+    "address": 30529,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kWh"
+   },
+   {
+    "key": "daily_energy_kwh",
+    "name": "Daily Yield",
+    "address": 30535,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kWh"
+   },
+   {
+    "key": "dc_current",
+    "name": "DC Current Input 1",
+    "address": 30769,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "A"
+   },
+   {
+    "key": "dc_voltage",
+    "name": "DC Voltage Input 1",
+    "address": 30771,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.01,
+    "unit": "V"
+   },
+   {
+    "key": "input_power_kw",
+    "name": "DC Power Input 1",
+    "address": 30773,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "active_power_kw",
+    "name": "Active Power",
+    "address": 30775,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "voltage_l1",
+    "name": "Grid Voltage L1",
+    "address": 30783,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.01,
+    "unit": "V"
+   },
+   {
+    "key": "voltage_l2",
+    "name": "Grid Voltage L2",
+    "address": 30785,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.01,
+    "unit": "V"
+   },
+   {
+    "key": "voltage_l3",
+    "name": "Grid Voltage L3",
+    "address": 30787,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.01,
+    "unit": "V"
+   },
+   {
+    "key": "current_l1",
+    "name": "Grid Current L1",
+    "address": 30977,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "A"
+   },
+   {
+    "key": "current_l2",
+    "name": "Grid Current L2",
+    "address": 30979,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "A"
+   },
+   {
+    "key": "current_l3",
+    "name": "Grid Current L3",
+    "address": 30981,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "A"
+   },
+   {
+    "key": "frequency",
+    "name": "Grid Frequency",
+    "address": 30803,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.01,
+    "unit": "Hz"
+   },
+   {
+    "key": "reactive_power_kvar",
+    "name": "Reactive Power",
+    "address": 30805,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kVAr"
+   },
+   {
+    "key": "temperature_c",
+    "name": "Internal Temperature",
+    "address": 30953,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.1,
+    "unit": "°C"
+   },
+   {
+    "key": "status_code",
+    "name": "Operating Status",
+    "address": 30201,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 1,
+    "unit": ""
+   },
+   {
+    "key": "fault_code",
+    "name": "Current Event Number",
+    "address": 30247,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 1,
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "sunspec_model_103_fronius_solaredge_abb_delta",
+  "name": "SunSpec Model 103 (Fronius / SolarEdge / ABB / Delta)",
+  "protocol": "modbus_tcp",
+  "byte_order": "big_endian",
+  "notes": "نقشه استاندارد SunSpec با base=40000 و مدل 103 در آفست 40069. اگر سازنده base دیگری (مثلاً 0 یا 50000) داشته باشد، همه آدرس‌ها را به همان اندازه جابه‌جا کنید. مقادیر SunSpec ضریب توان ده (SF) جدا دارند؛ اینجا ضرایب رایج اعمال شده و در صورت نیاز قابل ویرایش است.",
+  "registers": [
+   {
+    "key": "current_total",
+    "name": "AC Current Total",
+    "address": 40071,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "current_l1",
+    "name": "AC Current L1",
+    "address": 40072,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "current_l2",
+    "name": "AC Current L2",
+    "address": 40073,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "current_l3",
+    "name": "AC Current L3",
+    "address": 40074,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "voltage_l1",
+    "name": "AC Voltage L1-N",
+    "address": 40079,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "voltage_l2",
+    "name": "AC Voltage L2-N",
+    "address": 40080,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "voltage_l3",
+    "name": "AC Voltage L3-N",
+    "address": 40081,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "active_power_kw",
+    "name": "AC Power",
+    "address": 40083,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "frequency",
+    "name": "Grid Frequency",
+    "address": 40085,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "Hz"
+   },
+   {
+    "key": "reactive_power_kvar",
+    "name": "Reactive Power",
+    "address": 40089,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": "kVAr"
+   },
+   {
+    "key": "power_factor",
+    "name": "Power Factor",
+    "address": 40091,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "%"
+   },
+   {
+    "key": "total_energy_kwh",
+    "name": "AC Energy",
+    "address": 40093,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kWh"
+   },
+   {
+    "key": "dc_current",
+    "name": "DC Current",
+    "address": 40096,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "dc_voltage",
+    "name": "DC Voltage",
+    "address": 40098,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "input_power_kw",
+    "name": "DC Power",
+    "address": 40100,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "temperature_c",
+    "name": "Heat Sink Temperature",
+    "address": 40103,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "°C"
+   },
+   {
+    "key": "status_code",
+    "name": "Operating State",
+    "address": 40107,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   },
+   {
+    "key": "fault_code",
+    "name": "Vendor Event Flags",
+    "address": 40111,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 1,
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "kaco_blueplanet_tl3_nx3",
+  "name": "KACO blueplanet (سری TL3 / NX3)",
+  "protocol": "modbus_tcp",
+  "byte_order": "big_endian",
+  "notes": "پورت ۵۰۲، Unit ID پیش‌فرض ۱. نقشه بر اساس SunSpec است که KACO از آدرس ۴۰۰۰۰ به بعد پیاده کرده؛ اگر دستگاه شما آدرس‌های SunSpec دارد از همان نوع «SunSpec Model 103» هم می‌توانید استفاده کنید.",
+  "registers": [
+   {
+    "key": "ac_current_total",
+    "name": "AC Current",
+    "address": 40071,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "ac_current_l1",
+    "name": "AC Current L1",
+    "address": 40072,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "ac_current_l2",
+    "name": "AC Current L2",
+    "address": 40073,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "ac_current_l3",
+    "name": "AC Current L3",
+    "address": 40074,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "ac_voltage_l1",
+    "name": "AC Voltage L1-N",
+    "address": 40079,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "ac_voltage_l2",
+    "name": "AC Voltage L2-N",
+    "address": 40080,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "ac_voltage_l3",
+    "name": "AC Voltage L3-N",
+    "address": 40081,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "active_power_kw",
+    "name": "AC Power",
+    "address": 40083,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "frequency",
+    "name": "Frequency",
+    "address": 40085,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "Hz"
+   },
+   {
+    "key": "reactive_power_kvar",
+    "name": "Reactive Power",
+    "address": 40089,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": "kvar"
+   },
+   {
+    "key": "power_factor",
+    "name": "Power Factor",
+    "address": 40091,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": ""
+   },
+   {
+    "key": "total_energy_kwh",
+    "name": "Total Energy",
+    "address": 40093,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kWh"
+   },
+   {
+    "key": "dc_current",
+    "name": "DC Current",
+    "address": 40096,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "dc_voltage",
+    "name": "DC Voltage",
+    "address": 40098,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "input_power_kw",
+    "name": "DC Power",
+    "address": 40100,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "temperature_c",
+    "name": "Heat Sink Temperature",
+    "address": 40103,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "°C"
+   },
+   {
+    "key": "status_code",
+    "name": "Operating State",
+    "address": 40107,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   },
+   {
+    "key": "fault_code",
+    "name": "Event Flags",
+    "address": 40109,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 1,
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "deye_sunsynk_sun_xk_sg",
+  "name": "Deye / Sunsynk هیبرید (سری SUN-xK-SG)",
+  "protocol": "modbus_rtu",
+  "byte_order": "big_endian",
+  "notes": "RS485 با ۹۶۰۰ باود و Unit ID پیش‌فرض ۱. برای مدل‌های سه‌فاز (SG04LP3) همین نقشه کار می‌کند و رجیسترهای فاز دوم و سوم هم پر می‌شوند. اگر از لاگر وای‌فای Solarman استفاده می‌کنید، به‌جای این نوع از نوع HTTP/JSON عمومی استفاده کنید.",
+  "registers": [
+   {
+    "key": "status_code",
+    "name": "Running State",
+    "address": 500,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   },
+   {
+    "key": "daily_energy_kwh",
+    "name": "Daily PV Energy",
+    "address": 529,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "kWh"
+   },
+   {
+    "key": "total_energy_kwh",
+    "name": "Total PV Energy",
+    "address": 534,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.1,
+    "unit": "kWh"
+   },
+   {
+    "key": "daily_battery_charge_kwh",
+    "name": "Daily Battery Charge",
+    "address": 514,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "kWh"
+   },
+   {
+    "key": "daily_battery_discharge_kwh",
+    "name": "Daily Battery Discharge",
+    "address": 515,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "kWh"
+   },
+   {
+    "key": "daily_grid_import_kwh",
+    "name": "Daily Grid Import",
+    "address": 520,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "kWh"
+   },
+   {
+    "key": "daily_grid_export_kwh",
+    "name": "Daily Grid Export",
+    "address": 521,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "kWh"
+   },
+   {
+    "key": "daily_load_kwh",
+    "name": "Daily Load Consumption",
+    "address": 526,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "kWh"
+   },
+   {
+    "key": "ac_voltage_l1",
+    "name": "Grid Voltage L1",
+    "address": 598,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "ac_voltage_l2",
+    "name": "Grid Voltage L2",
+    "address": 599,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "ac_voltage_l3",
+    "name": "Grid Voltage L3",
+    "address": 600,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "frequency",
+    "name": "Grid Frequency",
+    "address": 609,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "Hz"
+   },
+   {
+    "key": "active_power_kw",
+    "name": "Total Grid Power",
+    "address": 625,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "load_power_kw",
+    "name": "Total Load Power",
+    "address": 653,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "battery_voltage",
+    "name": "Battery Voltage",
+    "address": 587,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "V"
+   },
+   {
+    "key": "battery_soc",
+    "name": "Battery SOC",
+    "address": 588,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": "%"
+   },
+   {
+    "key": "battery_power_kw",
+    "name": "Battery Power",
+    "address": 590,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "battery_current",
+    "name": "Battery Current",
+    "address": 591,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "battery_temperature_c",
+    "name": "Battery Temperature",
+    "address": 586,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "°C"
+   },
+   {
+    "key": "pv1_voltage",
+    "name": "PV1 Voltage",
+    "address": 676,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv1_current",
+    "name": "PV1 Current",
+    "address": 677,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "pv2_voltage",
+    "name": "PV2 Voltage",
+    "address": 678,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv2_current",
+    "name": "PV2 Current",
+    "address": 679,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "pv3_voltage",
+    "name": "PV3 Voltage",
+    "address": 680,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv3_current",
+    "name": "PV3 Current",
+    "address": 681,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "pv4_voltage",
+    "name": "PV4 Voltage",
+    "address": 682,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv4_current",
+    "name": "PV4 Current",
+    "address": 683,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "input_power_kw",
+    "name": "PV1 Power",
+    "address": 672,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "temperature_c",
+    "name": "Radiator Temperature",
+    "address": 541,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "°C"
+   },
+   {
+    "key": "fault_code",
+    "name": "Fault Word 1",
+    "address": 553,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "goodwe_smt_mt_dt",
+  "name": "GoodWe (سری SMT / MT / DT)",
+  "protocol": "modbus_rtu",
+  "byte_order": "big_endian",
+  "notes": "RS485 با ۹۶۰۰ باود، Unit ID پیش‌فرض ۲۴۷ (نه ۱). برای اتصال TCP از پورت ۵۰۲ روی EzLogger استفاده کنید.",
+  "registers": [
+   {
+    "key": "pv1_voltage",
+    "name": "PV1 Voltage",
+    "address": 35103,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv1_current",
+    "name": "PV1 Current",
+    "address": 35104,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "pv2_voltage",
+    "name": "PV2 Voltage",
+    "address": 35107,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv2_current",
+    "name": "PV2 Current",
+    "address": 35108,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "pv3_voltage",
+    "name": "PV3 Voltage",
+    "address": 35111,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv3_current",
+    "name": "PV3 Current",
+    "address": 35112,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "pv4_voltage",
+    "name": "PV4 Voltage",
+    "address": 35115,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv4_current",
+    "name": "PV4 Current",
+    "address": 35116,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "input_power_kw",
+    "name": "Total PV Power",
+    "address": 35301,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "ac_voltage_l1",
+    "name": "Grid Voltage L1",
+    "address": 35121,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "ac_current_l1",
+    "name": "Grid Current L1",
+    "address": 35122,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "ac_voltage_l2",
+    "name": "Grid Voltage L2",
+    "address": 35125,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "ac_voltage_l3",
+    "name": "Grid Voltage L3",
+    "address": 35129,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "frequency",
+    "name": "Grid Frequency",
+    "address": 35123,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "Hz"
+   },
+   {
+    "key": "active_power_kw",
+    "name": "Total AC Power",
+    "address": 35138,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "status_code",
+    "name": "Work Mode",
+    "address": 35143,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   },
+   {
+    "key": "temperature_c",
+    "name": "Inner Temperature",
+    "address": 35174,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "°C"
+   },
+   {
+    "key": "daily_energy_kwh",
+    "name": "E-Day",
+    "address": 35193,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "kWh"
+   },
+   {
+    "key": "total_energy_kwh",
+    "name": "E-Total",
+    "address": 35191,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.1,
+    "unit": "kWh"
+   },
+   {
+    "key": "fault_code",
+    "name": "Error Message",
+    "address": 35189,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 1,
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "solis_ginlong_4g_5g",
+  "name": "Solis / Ginlong (سری 4G / 5G سه‌فاز)",
+  "protocol": "modbus_rtu",
+  "byte_order": "big_endian",
+  "notes": "RS485 با ۹۶۰۰ باود، Unit ID پیش‌فرض ۱. آدرس‌ها در دفترچه Solis یک‌پایه چاپ شده‌اند؛ مقادیر اینجا صفرپایه هستند. اگر خطای Illegal Address گرفتید، یک واحد اضافه کنید.",
+  "registers": [
+   {
+    "key": "total_energy_kwh",
+    "name": "Total Energy",
+    "address": 3008,
+    "function_code": 4,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 1,
+    "unit": "kWh"
+   },
+   {
+    "key": "daily_energy_kwh",
+    "name": "Today Energy",
+    "address": 3014,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "kWh"
+   },
+   {
+    "key": "pv1_voltage",
+    "name": "DC Voltage 1",
+    "address": 3021,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv1_current",
+    "name": "DC Current 1",
+    "address": 3022,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "pv2_voltage",
+    "name": "DC Voltage 2",
+    "address": 3023,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "pv2_current",
+    "name": "DC Current 2",
+    "address": 3024,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "input_power_kw",
+    "name": "Total DC Power",
+    "address": 3006,
+    "function_code": 4,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "active_power_kw",
+    "name": "Active Power",
+    "address": 3004,
+    "function_code": 4,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "reactive_power_kvar",
+    "name": "Reactive Power",
+    "address": 3055,
+    "function_code": 4,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kvar"
+   },
+   {
+    "key": "ac_voltage_l1",
+    "name": "AC Voltage L1",
+    "address": 3033,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "ac_voltage_l2",
+    "name": "AC Voltage L2",
+    "address": 3034,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "ac_voltage_l3",
+    "name": "AC Voltage L3",
+    "address": 3035,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "ac_current_l1",
+    "name": "AC Current L1",
+    "address": 3036,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "ac_current_l2",
+    "name": "AC Current L2",
+    "address": 3037,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "ac_current_l3",
+    "name": "AC Current L3",
+    "address": 3038,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "frequency",
+    "name": "Grid Frequency",
+    "address": 3042,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "Hz"
+   },
+   {
+    "key": "temperature_c",
+    "name": "Inverter Temperature",
+    "address": 3041,
+    "function_code": 4,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "°C"
+   },
+   {
+    "key": "status_code",
+    "name": "Working Status",
+    "address": 3043,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   },
+   {
+    "key": "fault_code",
+    "name": "Fault Code 01",
+    "address": 3045,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "fronius_symo_eco_sunspec",
+  "name": "Fronius Symo / Eco (SunSpec)",
+  "protocol": "modbus_tcp",
+  "byte_order": "big_endian",
+  "notes": "پورت ۵۰۲، Unit ID ۱ برای خود اینورتر (۲۴۰ برای Datamanager). در تنظیمات اینورتر باید Modbus TCP روشن و حالت «float» یا «int+SF» انتخاب شده باشد؛ این نقشه برای حالت int+SF است.",
+  "registers": [
+   {
+    "key": "ac_current_total",
+    "name": "AC Total Current",
+    "address": 40072,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "ac_voltage_l1",
+    "name": "Voltage L1-N",
+    "address": 40080,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "ac_voltage_l2",
+    "name": "Voltage L2-N",
+    "address": 40081,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "ac_voltage_l3",
+    "name": "Voltage L3-N",
+    "address": 40082,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "active_power_kw",
+    "name": "AC Power",
+    "address": 40084,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "frequency",
+    "name": "Frequency",
+    "address": 40086,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "Hz"
+   },
+   {
+    "key": "total_energy_kwh",
+    "name": "AC Lifetime Energy",
+    "address": 40094,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kWh"
+   },
+   {
+    "key": "dc_current",
+    "name": "DC Current",
+    "address": 40097,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.01,
+    "unit": "A"
+   },
+   {
+    "key": "dc_voltage",
+    "name": "DC Voltage",
+    "address": 40099,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "input_power_kw",
+    "name": "DC Power",
+    "address": 40101,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "temperature_c",
+    "name": "Cabinet Temperature",
+    "address": 40104,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "°C"
+   },
+   {
+    "key": "status_code",
+    "name": "Operating State",
+    "address": 40108,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "sungrow_sg_cx_hx_mv_skid",
+  "name": "Sungrow SG سنترال (سری CX / HX / MV Skid)",
+  "protocol": "modbus_tcp",
+  "byte_order": "big_endian",
+  "notes": "پورت ۵۰۲، Unit ID پیش‌فرض ۱ (روی Logger1000 معمولاً شماره اینورتر). آدرس‌ها یک‌پایه چاپ شده‌اند و اینجا صفرپایه نوشته شده‌اند.",
+  "registers": [
+   {
+    "key": "daily_energy_kwh",
+    "name": "Daily Power Yield",
+    "address": 5002,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "kWh"
+   },
+   {
+    "key": "total_energy_kwh",
+    "name": "Total Power Yield",
+    "address": 5003,
+    "function_code": 4,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 1,
+    "unit": "kWh"
+   },
+   {
+    "key": "temperature_c",
+    "name": "Internal Temperature",
+    "address": 5007,
+    "function_code": 4,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "°C"
+   },
+   {
+    "key": "input_power_kw",
+    "name": "Total DC Power",
+    "address": 5016,
+    "function_code": 4,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "ac_voltage_l1",
+    "name": "Grid Voltage A-B",
+    "address": 5018,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "ac_voltage_l2",
+    "name": "Grid Voltage B-C",
+    "address": 5019,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "ac_voltage_l3",
+    "name": "Grid Voltage C-A",
+    "address": 5020,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "V"
+   },
+   {
+    "key": "ac_current_l1",
+    "name": "Current A",
+    "address": 5021,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "ac_current_l2",
+    "name": "Current B",
+    "address": 5022,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "ac_current_l3",
+    "name": "Current C",
+    "address": 5023,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "A"
+   },
+   {
+    "key": "active_power_kw",
+    "name": "Total Active Power",
+    "address": 5030,
+    "function_code": 4,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "reactive_power_kvar",
+    "name": "Total Reactive Power",
+    "address": 5032,
+    "function_code": 4,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kvar"
+   },
+   {
+    "key": "power_factor",
+    "name": "Power Factor",
+    "address": 5034,
+    "function_code": 4,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": ""
+   },
+   {
+    "key": "frequency",
+    "name": "Grid Frequency",
+    "address": 5035,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 0.1,
+    "unit": "Hz"
+   },
+   {
+    "key": "status_code",
+    "name": "Work State",
+    "address": 5037,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   },
+   {
+    "key": "fault_code",
+    "name": "Fault Code 1",
+    "address": 5044,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   },
+   {
+    "key": "insulation_resistance_kohm",
+    "name": "Insulation Resistance",
+    "address": 5070,
+    "function_code": 4,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": "kΩ"
+   }
+  ]
+ },
+ {
+  "id": "huawei_smartlogger_3000",
+  "name": "Huawei SmartLogger 3000 (کل نیروگاه)",
+  "protocol": "modbus_tcp",
+  "byte_order": "big_endian",
+  "notes": "اطلاعات تجمیعی کل نیروگاه از SmartLogger (به‌جای خواندن تک‌تک اینورترها). پورت 502، FC03. آدرس‌ها از فهرست AGG؛ ضرایب (توان ×1000، انرژی ×10) از سند Huawei. اگر هم اینورترها و هم SmartLogger را اضافه کنید، تولید دوبار شمرده می‌شود؛ یکی را انتخاب کنید.",
+  "registers": [
+   {
+    "key": "input_power_kw",
+    "name": "Input Power",
+    "address": 40521,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "active_power_kw",
+    "name": "Active Power",
+    "address": 40525,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "reactive_power_kvar",
+    "name": "Reactive Power",
+    "address": 40544,
+    "function_code": 3,
+    "data_type": "int32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kvar"
+   },
+   {
+    "key": "power_factor",
+    "name": "Power Factor",
+    "address": 40532,
+    "function_code": 3,
+    "data_type": "int16",
+    "length": 1,
+    "scale": 0.001,
+    "unit": ""
+   },
+   {
+    "key": "total_energy_kwh",
+    "name": "E-total",
+    "address": 40560,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.1,
+    "unit": "kWh"
+   },
+   {
+    "key": "daily_energy_kwh",
+    "name": "E-daily",
+    "address": 40562,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 0.1,
+    "unit": "kWh"
+   },
+   {
+    "key": "status_code",
+    "name": "Plant Status",
+    "address": 40543,
+    "function_code": 3,
+    "data_type": "uint16",
+    "length": 1,
+    "scale": 1,
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "kostal_piko_iq_plenticore",
+  "name": "KOSTAL Piko IQ / Plenticore (اینورتر تک‌فاز و سه‌فاز)",
+  "protocol": "modbus_tcp",
+  "byte_order": "word_swapped",
+  "notes": "پورت 1502 و Unit ID = 71 (پیش‌فرض کاستال)؛ باید در منوی اینورتر «Modbus/SunSpec» فعال شود. FC03، float32 با کلمه کم‌ارزش اول. توان‌ها به وات‌اند. آدرس‌های 100 تا 178 از فهرست AGG؛ انرژی تجمعی (320) و روزانه (322) از سند Kostal و به‌صورت Wh هستند.",
+  "registers": [
+   {
+    "key": "input_power_kw",
+    "name": "Total DC Power",
+    "address": 100,
+    "function_code": 3,
+    "data_type": "float32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "power_factor",
+    "name": "Actual cos φ",
+    "address": 150,
+    "function_code": 3,
+    "data_type": "float32",
+    "length": 2,
+    "scale": 1,
+    "unit": ""
+   },
+   {
+    "key": "frequency",
+    "name": "Grid Frequency",
+    "address": 152,
+    "function_code": 3,
+    "data_type": "float32",
+    "length": 2,
+    "scale": 1,
+    "unit": "Hz"
+   },
+   {
+    "key": "ac_current_l1",
+    "name": "Current Phase 1",
+    "address": 154,
+    "function_code": 3,
+    "data_type": "float32",
+    "length": 2,
+    "scale": 1,
+    "unit": "A"
+   },
+   {
+    "key": "ac_voltage_l1",
+    "name": "Voltage Phase 1",
+    "address": 158,
+    "function_code": 3,
+    "data_type": "float32",
+    "length": 2,
+    "scale": 1,
+    "unit": "V"
+   },
+   {
+    "key": "ac_current_l2",
+    "name": "Current Phase 2",
+    "address": 160,
+    "function_code": 3,
+    "data_type": "float32",
+    "length": 2,
+    "scale": 1,
+    "unit": "A"
+   },
+   {
+    "key": "ac_voltage_l2",
+    "name": "Voltage Phase 2",
+    "address": 164,
+    "function_code": 3,
+    "data_type": "float32",
+    "length": 2,
+    "scale": 1,
+    "unit": "V"
+   },
+   {
+    "key": "ac_current_l3",
+    "name": "Current Phase 3",
+    "address": 166,
+    "function_code": 3,
+    "data_type": "float32",
+    "length": 2,
+    "scale": 1,
+    "unit": "A"
+   },
+   {
+    "key": "ac_voltage_l3",
+    "name": "Voltage Phase 3",
+    "address": 170,
+    "function_code": 3,
+    "data_type": "float32",
+    "length": 2,
+    "scale": 1,
+    "unit": "V"
+   },
+   {
+    "key": "active_power_kw",
+    "name": "Total AC Active Power",
+    "address": 172,
+    "function_code": 3,
+    "data_type": "float32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kW"
+   },
+   {
+    "key": "reactive_power_kvar",
+    "name": "Total AC Reactive Power",
+    "address": 174,
+    "function_code": 3,
+    "data_type": "float32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kvar"
+   },
+   {
+    "key": "total_energy_kwh",
+    "name": "Total Yield",
+    "address": 320,
+    "function_code": 3,
+    "data_type": "float32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kWh"
+   },
+   {
+    "key": "daily_energy_kwh",
+    "name": "Daily Yield",
+    "address": 322,
+    "function_code": 3,
+    "data_type": "float32",
+    "length": 2,
+    "scale": 0.001,
+    "unit": "kWh"
+   },
+   {
+    "key": "status_code",
+    "name": "Inverter State",
+    "address": 56,
+    "function_code": 3,
+    "data_type": "uint32",
+    "length": 2,
+    "scale": 1,
+    "unit": ""
+   }
+  ]
+ }
+]
