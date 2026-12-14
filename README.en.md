@@ -57,6 +57,14 @@ Set these as environment variables:
 | `POLL_S` | `5` | Polling interval (seconds) |
 | `RECORD_S` | `60` | Recording interval (seconds) |
 | `RETENTION_DAYS` | `730` | Older data is deleted |
+| `LITE_UPDATE_CHECK` | `1` | `0` turns off the automatic check for a new version on GitHub |
+| `LITE_UPDATE_HOURS` | `12` | Hours between update checks |
+
+**Updates:** every 12 hours the app looks at the latest Release of this repository on GitHub and shows a new version at the
+top of the page (no account or token; only the version number is read). In Settings → "به‌روزرسانی از GitHub", enter your
+password to download that Release's `tapik-lite-<version>.zip`, check it against the published SHA-256 and install it. Only
+program files change, never the `data` folder; the previous files are kept in `data/update-backup/`. When started with
+`start.sh` or `START.bat`, the app restarts by itself.
 
 > ⚠️ The app has no HTTPS. Run it only on a trusted internal network and never expose its port to the internet.
 

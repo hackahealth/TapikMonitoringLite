@@ -87,4 +87,11 @@ test('end to end: setup, add inverter, poll, record, history', async t => {
   assert.equal((await call('/api/login', 'POST', { password: 'wrong-pass' })).status, 401);
   assert.equal((await call('/api/login', 'POST', { password: 'password123' })).status, 200);
   assert.equal((await call(`/api/devices/${add.body.id}?confirm=1`, 'DELETE')).status, 200);
+
+  const upd = await call('/api/update');
+  assert.equal(upd.status, 200);
+  assert.equal(upd.body.current, require('../package.json').version);
+  assert.equal((await call('/api/update/apply', 'POST', { password: 'wrong-pass' })).status, 401);
+  await call('/api/logout', 'POST');
+  assert.equal((await call('/api/update')).status, 401);
 });

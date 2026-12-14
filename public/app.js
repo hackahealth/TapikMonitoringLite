@@ -188,6 +188,46 @@ $('pwForm').addEventListener('submit', async e => {
   } catch (err) { $('pwMsg').textContent = err.message; }
 });
 
+/* ---------- updates from GitHub ---------- */
+const fmtTime = t => t ? new Date(t).toLocaleString('fa-IR') : '—';
+function renderUpdate(u) {
+  const lines = [`نسخه نصب‌شده: ${u.current}`];
+  if (u.latest) lines.push(`آخرین نسخه در GitHub: ${u.latest}` + (u.source === 'branch' ? ` (شاخه ${u.branch}${u.commit ? '، ' + u.commit : ''}؛ هنوز Release نیست)` : ''));
+  lines.push(`آخرین بررسی: ${fmtTime(u.checked_at)}` + (u.auto_check === false ? ' (بررسی خودکار خاموش)' : ''));
+  if (u.error) lines.push(`خطای آخرین بررسی: ${u.error}`);
+  if (u.available && !u.one_click) lines.push('نسخه تازه هست ولی فایل نصب یک‌کلیکی ندارد؛ از صفحه GitHub دستی به‌روز کنید.');
+  if (!u.available && u.latest) lines.push('همین نسخه آخرین است.');
+  $('updInfo').textContent = lines.join('\n');
+  $('updInfo').style.whiteSpace = 'pre-line';
+  $('updNotes').textContent = u.available && u.notes ? u.notes : '';
+  $('updNotes').classList.toggle('hidden', !(u.available && u.notes));
+  $('updForm').classList.toggle('hidden', !u.one_click);
+  const b = $('updBanner');
+  if (u.available) {
+    b.innerHTML = `<span>نسخه تازه TAPIK Lite (${esc(u.latest)}) در GitHub منتشر شده است.</span>
+      <span><button type="button" class="ghost" id="updGo">مشاهده</button>${u.url ? ` <a href="${esc(u.url)}" target="_blank" rel="noopener noreferrer">GitHub</a>` : ''}</span>`;
+    b.classList.remove('hidden');
+    $('updGo').addEventListener('click', () => document.querySelector('[data-tab="settings"]').click());
+  } else b.classList.add('hidden');
+}
+async function loadUpdate() { try { renderUpdate(await api('/api/update')); } catch { /* ignore */ } }
+$('updCheck').addEventListener('click', async () => {
+  $('updMsg').textContent = 'در حال بررسی…';
+  try { const u = await api('/api/update/check', { method: 'POST' }); renderUpdate(u); $('updMsg').textContent = u.error ? '' : 'بررسی شد.'; }
+  catch (err) { $('updMsg').textContent = err.message; }
+});
+$('updForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  if (!confirm('نسخه تازه دریافت، با هش منتشرشده سنجیده و نصب می‌شود و برنامه دوباره راه می‌افتد. ادامه؟')) return;
+  $('updApply').disabled = true; $('updMsg').textContent = 'در حال دریافت و نصب…';
+  try {
+    const r = await api('/api/update/apply', { method: 'POST', body: { password: $('updPw').value } });
+    $('updMsg').textContent = `نسخه ${r.version} نصب شد؛ برنامه دوباره راه می‌افتد. چند ثانیه دیگر صفحه تازه می‌شود.`;
+    setTimeout(() => location.reload(), 8000);
+  } catch (err) { $('updMsg').textContent = err.message; }
+  finally { $('updApply').disabled = false; $('updPw').value = ''; }
+});
+
 /* ---------- start ---------- */
 async function start() {
   $('auth').classList.add('hidden');
@@ -199,6 +239,8 @@ async function start() {
   refreshLive();
   clearInterval(liveTimer);
   liveTimer = setInterval(refreshLive, 5000);
+  loadUpdate();
+  setInterval(loadUpdate, 30 * 60000);
 }
 (async () => {
   const s = await api('/api/status', { auth: true });

@@ -4,6 +4,7 @@ const path = require('path');
 const express = require('express');
 const { getSetting, setSetting } = require('./db');
 const maps = require('./maps');
+const updates = require('./updates');
 
 const SESSION_MS = 12 * 3600 * 1000;
 const DAY = 86400000;
@@ -28,7 +29,7 @@ function cookies(req) {
   return out;
 }
 
-function createApp(db, poller) {
+function createApp(db, poller, opts = {}) {
   const app = express();
   const sessions = new Map();
   const failures = new Map();
@@ -217,6 +218,24 @@ function createApp(db, poller) {
       res.write(new Date(Number(r.ts)).toISOString() + ',' + keys.map(k => p[k] ?? '').map(q).join(',') + '\n');
     }
     res.end();
+  });
+
+  // Updates from the public GitHub repository (only the logged-in admin).
+  app.get('/api/update', (req, res) => res.json(updates.status(db)));
+  app.post('/api/update/check', async (req, res) => {
+    const s = await updates.check(db);
+    res.json({ ...updates.status(db), error: s.error || null });
+  });
+  app.post('/api/update/apply', async (req, res) => {
+    if (!checkPassword(req.body?.password || '', getSetting(db, 'password'))) return fail(res, 401, 'bad_password', 'برای نصب به‌روزرسانی رمز را دوباره وارد کنید.');
+    try {
+      const r = await updates.apply(db, { dataDir: opts.dataDir || path.join(__dirname, '..', 'data'), root: opts.root });
+      res.json(r);
+      // Exit code 75 = restart with the new version (start.sh / START.bat loop on it).
+      if (r.restart && opts.onRestart) setTimeout(opts.onRestart, 500);
+    } catch (e) {
+      fail(res, e.status || 502, 'update_failed', e.message);
+    }
   });
 
   app.use('/api', (req, res) => fail(res, 404, 'not_found', 'این مسیر وجود ندارد.'));

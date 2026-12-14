@@ -34,3 +34,6 @@ th { color: var(--muted); font-weight: normal; }
 .b-disabled, .b-starting { background: var(--off); }
 .chartBox { position: relative; height: 320px; }
 .auth { display: flex; justify-content: center; padding-top: 12vh; } .auth form { width: 340px; display: flex; flex-direction: column; gap: 12px; }
+
+.banner { border-color: var(--accent, var(--line)); display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.notes { white-space: pre-wrap; max-height: 220px; overflow: auto; font-size: 13px; border: 1px solid var(--line); border-radius: 8px; padding: 8px; margin: 8px 0; }

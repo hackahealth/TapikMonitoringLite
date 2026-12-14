@@ -28,6 +28,8 @@
     </nav>
   </header>
 
+  <div id="updBanner" class="card banner hidden"></div>
+
   <section id="tab-dash">
     <div class="kpis">
       <div class="card kpi"><div class="muted">توان کل</div><div class="big" id="kTotal">—</div></div>
@@ -85,6 +87,19 @@
   </section>
 
   <section id="tab-settings" class="hidden">
+    <div class="card narrow" id="updCard">
+      <h2>به‌روزرسانی از GitHub</h2>
+      <p id="updInfo" class="muted"></p>
+      <div id="updNotes" class="notes hidden"></div>
+      <div class="actions">
+        <button type="button" id="updCheck" class="ghost">بررسی همین حالا</button>
+      </div>
+      <form id="updForm" class="hidden">
+        <label>رمز (برای نصب) <input type="password" id="updPw" required autocomplete="current-password"></label>
+        <button type="submit" id="updApply">دریافت و نصب</button>
+      </form>
+      <p id="updMsg" class="muted"></p>
+    </div>
     <form id="pwForm" class="card narrow">
       <h2>تغییر رمز</h2>
       <label>رمز فعلی <input type="password" id="pwCur" required autocomplete="current-password"></label>
